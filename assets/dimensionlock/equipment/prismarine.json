@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "dimensionlock:prismarine"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "dimensionlock:prismarine"
+      }
+    ]
+  }
+}
