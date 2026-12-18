@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "dimensionlock:block/prismarine_torch"
+    },
+    "hanging=true": {
+      "model": "dimensionlock:block/prismarine_torch_hanging"
+    }
+  }
+}
