@@ -1,0 +1,7 @@
+{
+  "parent": "dimensionlock:item/predator_fish",
+  "textures": {
+    "skin": "dimensionlock:item/predator_fish_red",
+    "particle": "dimensionlock:item/predator_fish_red"
+  }
+}
