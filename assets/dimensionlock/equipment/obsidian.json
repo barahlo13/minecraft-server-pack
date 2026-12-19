@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "dimensionlock:obsidian"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "dimensionlock:obsidian"
+      }
+    ]
+  }
+}
