@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "dimensionlock:block/edible_coral_stage1"
+  }
+}
