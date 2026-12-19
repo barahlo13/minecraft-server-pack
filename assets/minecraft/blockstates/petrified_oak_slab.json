@@ -1,7 +1,13 @@
 {
   "variants": {
-    "type=bottom": { "model": "minecraft:block/petrified_oak_slab" },
-    "type=double": { "model": "dimensionlock:block/luminite_ore" },
-    "type=top": { "model": "minecraft:block/petrified_oak_slab_top" }
+    "type=bottom": {
+      "model": "dimensionlock:block/disenchanter"
+    },
+    "type=double": {
+      "model": "dimensionlock:block/luminite_ore"
+    },
+    "type=top": {
+      "model": "minecraft:block/petrified_oak_slab_top"
+    }
   }
 }
