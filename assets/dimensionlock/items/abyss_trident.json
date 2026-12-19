@@ -1,0 +1,56 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "ground",
+          "fixed",
+          "on_shelf"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "dimensionlock:item/abyss_trident"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "property": "minecraft:using_item",
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "dimensionlock:item/abyss_trident_in_hand"
+      },
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "dimensionlock:item/abyss_trident_throwing"
+      },
+      "transformation": {
+        "translation": [
+          -0.5,
+          -0.875,
+          -0.5
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "left_rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "right_rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  }
+}
