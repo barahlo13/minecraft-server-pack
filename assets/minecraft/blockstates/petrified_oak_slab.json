@@ -7,7 +7,7 @@
       "model": "dimensionlock:block/luminite_ore"
     },
     "type=top": {
-      "model": "minecraft:block/petrified_oak_slab_top"
+      "model": "dimensionlock:block/fusion_table"
     }
   }
 }
