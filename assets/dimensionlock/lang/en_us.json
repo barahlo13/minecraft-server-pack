@@ -290,6 +290,10 @@
  "dl.69bb8c8": "The harpoon only shoots underwater",
  "dl.b9bae9b5": "Any 3 such items protect from the Nether heat",
  "dl.bd025f99": "✦ Heat Resistance",
+ "dl.d14b2669": "Moon Shield",
+ "dl.69e6b803": "Blocks instantly, with no delay",
+ "dl.ab96981b": "Whoever hits the shield flies up",
+ "dl.4ba4cc4e": "Raise it in the air to fall slowly",
  "dl.7dfd9746": "Write something on the sheet first",
  "dl.69eb7566": "This is an ordinary signed book, you need a book and quill",
  "dl.843a5dce": "Only its author can add to this guide",
@@ -717,5 +721,7 @@
  "dl.a841a93c": "In Space No One Can Hear You",
  "dl.42cfad5": "Suffocate on the Moon",
  "dl.74da11af": "Only the Warden Is Higher",
- "dl.4e9979f9": "Try taking a walk on the Nether roof"
+ "dl.4e9979f9": "Try taking a walk on the Nether roof",
+ "dl.4abe3755": "Soft Landing",
+ "dl.ecae5347": "Make a moon shield"
 }
