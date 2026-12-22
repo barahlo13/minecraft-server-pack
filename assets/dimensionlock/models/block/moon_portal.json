@@ -1,0 +1,1 @@
+{"textures":{"veil":{"force_translucent":true,"sprite":"dimensionlock:block/moon_portal"},"particle":"dimensionlock:block/moon_portal"},"elements":[{"from":[0,0,7],"to":[16,16,9],"light_emission":12,"faces":{"north":{"uv":[0,0,16,16],"texture":"#veil"},"south":{"uv":[0,0,16,16],"texture":"#veil"}}}]}
