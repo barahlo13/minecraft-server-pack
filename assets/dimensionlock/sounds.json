@@ -1,0 +1,18 @@
+{
+  "music_disc.moon_garden": {
+    "sounds": [
+      {
+        "name": "dimensionlock:records/moon_garden",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.trophy_march": {
+    "sounds": [
+      {
+        "name": "dimensionlock:records/trophy_march",
+        "stream": true
+      }
+    ]
+  }
+}
