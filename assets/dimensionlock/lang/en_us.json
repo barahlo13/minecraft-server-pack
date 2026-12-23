@@ -261,7 +261,6 @@
  "dl.12a6e1": "%s ↓",
  "dl.12a6df": "%s ↑",
  "dl.12a6e0": "%s →",
- "dl.d9276de0": "What can be fused",
  "dl.a9a17674": "Copper + slimeball + iron",
  "dl.235d6253": "Prismarine + slime block + diamond",
  "dl.6138c9f5": "Abyssal + viscous alloy + tempered",
@@ -294,6 +293,7 @@
  "dl.69e6b803": "Blocks instantly, with no delay",
  "dl.ab96981b": "Whoever hits the shield flies up",
  "dl.4ba4cc4e": "Raise it in the air to fall slowly",
+ "dl.625cfc40": "A blood moon is rising. Monsters are stronger tonight.",
  "dl.7dfd9746": "Write something on the sheet first",
  "dl.69eb7566": "This is an ordinary signed book, you need a book and quill",
  "dl.843a5dce": "Only its author can add to this guide",
@@ -723,5 +723,7 @@
  "dl.74da11af": "Only the Warden Is Higher",
  "dl.4e9979f9": "Try taking a walk on the Nether roof",
  "dl.4abe3755": "Soft Landing",
- "dl.ecae5347": "Make a moon shield"
+ "dl.ecae5347": "Make a moon shield",
+ "dl.5e6b6bb1": "The Moon Wants Blood",
+ "dl.c76a2fe2": "Defeat a monster on a blood moon night"
 }
