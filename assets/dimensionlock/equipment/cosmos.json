@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "dimensionlock:cosmos"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "dimensionlock:cosmos"
+      }
+    ]
+  }
+}
