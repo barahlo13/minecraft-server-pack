@@ -749,7 +749,7 @@
  "dl.bd778264": "Great Tide: wave %s of %s",
  "dl.358cebcb": "The last wave! A megalodon is rising from the deep.",
  "dl.12ea4539": "Monsters are pouring out of the maelstrom!",
- "dl.441cf726": "The Great Tide has receded. It will return with the next thunderstorm.",
+ "dl.a92f7635": "The Great Tide has receded. It will return with the next thunderstorm or at the call of a Tide Shell.",
  "dl.f4a376d5": "The Tide Is Repelled",
  "dl.5d12bea7": "The maelstrom remains. Who knows where it leads",
  "dl.77c78572": "A maelstrom to the Shoreless Sea has opened:",
@@ -866,5 +866,13 @@
  "dl.74effee0": "Holds 100 levels",
  "dl.9d4b1a1": "Holds 200 levels",
  "dl.5d13a8d0": "Bottomless Piggy Bank",
- "dl.11ab1ae0": "Upgrade an experience barrel to the abyss one"
+ "dl.11ab1ae0": "Upgrade an experience barrel to the abyss one",
+ "dl.88f1fab1": "The way to the Shoreless Sea is still closed. Call the Great Tide with a Tide Shell or wait for a thunderstorm.",
+ "dl.f16ebfdf": "Tide Shell",
+ "dl.f6c79896": "Right-click near open water",
+ "dl.14004ffb": "to call the Great Tide without a thunderstorm",
+ "dl.f69f72ca": "Works after the Eclipse King is defeated",
+ "dl.3f4f1528": "The Moon still holds the seas. Defeat the Eclipse King first",
+ "dl.6cba38ca": "The sea is busy: finish the fight with the Lord first",
+ "dl.79c298ef": "There is already a maelstrom nearby, sail farther away"
 }
