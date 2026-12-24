@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "dimensionlock:whale"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "dimensionlock:whale"
+      }
+    ]
+  }
+}

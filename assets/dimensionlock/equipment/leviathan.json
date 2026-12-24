@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "dimensionlock:leviathan"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "dimensionlock:leviathan"
+      }
+    ]
+  }
+}
