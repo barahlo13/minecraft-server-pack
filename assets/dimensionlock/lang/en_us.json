@@ -1003,7 +1003,7 @@
  "dl.94641fae": "Wear an amulet",
  "dl.5a04643": "Third Eye",
  "dl.830a6b92": "Wear a level three amulet",
- "dl.3bc0c2e4": "The crate is floating nearby, it is highlighted.",
+ "dl.a67c4d77": "The crate is floating nearby.",
  "dl.1d673cbb": "The crab is digging out. It only attacks players in survival.",
  "dl.abc0fcca": "Special Delivery",
  "dl.39b20ff8": "Open a crate floating in the sea",
@@ -1046,5 +1046,14 @@
  "dl.344ba8f5": "This map was not drawn here",
  "dl.95fcbae9": "To the treasure: %s",
  "dl.8fd02b2c": "An islet has appeared ahead!",
- "dl.b600d04e": "You misread the map: the treasure is the other way."
+ "dl.b600d04e": "You misread the map: the treasure is the other way.",
+ "dl.c8602a23": "Orbital Spacesuit",
+ "dl.7caeb911": "Orbital Chestplate",
+ "dl.73a169a3": "Orbital Leggings",
+ "dl.7646ba34": "Orbital Boots",
+ "dl.33fd572a": "Full set: the powers of regolith,",
+ "dl.9cd240d4": "ilmenite and heliolite at once",
+ "dl.63ecc500": "Repaired with heliolite",
+ "dl.32738b99": "Reaching Orbit",
+ "dl.4adb22e4": "Fuse regolith, ilmenite and heliolite armor and wear the full set"
 }
